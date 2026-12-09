@@ -1,2 +1,8 @@
+.env
+*.env
+*.key
+*.pem
+*.token
+*.p12
 *.tmp
 .DS_Store
